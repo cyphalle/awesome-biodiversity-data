@@ -70,6 +70,7 @@
 - [rgbif](https://docs.ropensci.org/rgbif/) - R interface to GBIF.
 - [pygbif](https://pygbif.readthedocs.io/) - Python interface to GBIF.
 - [rredlist](https://docs.ropensci.org/rredlist/) - R interface to IUCN Red List.
+- - [SaatPilot botanical synonyms](https://github.com/saatpilot/botanical-synonyms) - MIT-licensed Python library and command-line tool for botanical synonyms, accepted names and family (Catalogue of Life) and English common names (GBIF), with detection of scientific plant names in text.
 - [taxize](https://docs.ropensci.org/taxize/) - R taxonomic information toolkit.
 
 ## Frameworks & Standards
